@@ -1,0 +1,45 @@
+/* App-specific styles */
+
+/* Dashboard cards hover effect */
+.MuiCard-root {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.MuiCard-root:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Chart container styles */
+.chart-container {
+  position: relative;
+  margin: auto;
+  height: 80vh;
+  width: 100%;
+}
+
+/* File upload area */
+.file-upload-area {
+  border: 2px dashed #ccc;
+  border-radius: 8px;
+  padding: 20px;
+  text-align: center;
+  cursor: pointer;
+  transition: border-color 0.3s ease;
+}
+
+.file-upload-area:hover {
+  border-color: #1976d2;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+  .MuiToolbar-root {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .MuiToolbar-root .MuiButton-root {
+    margin-top: 8px;
+  }
+}

@@ -1,0 +1,13 @@
+Month,Product,Category,Sales,Quantity
+January,Laptop,Electronics,1200,5
+January,Smartphone,Electronics,800,10
+January,Headphones,Accessories,150,15
+February,Laptop,Electronics,1500,7
+February,Smartphone,Electronics,900,12
+February,Headphones,Accessories,200,20
+March,Laptop,Electronics,1300,6
+March,Smartphone,Electronics,850,11
+March,Headphones,Accessories,180,18
+April,Laptop,Electronics,1400,7
+April,Smartphone,Electronics,950,13
+April,Headphones,Accessories,220,22

@@ -1,0 +1,85 @@
+Month,Product,Category,Sales,Quantity,Region
+January,Laptop,Electronics,1200,5,North
+January,Smartphone,Electronics,800,10,North
+January,Headphones,Accessories,150,15,North
+January,Office Chair,Furniture,450,3,South
+January,Desk,Furniture,650,2,South
+January,Printer,Office Equipment,350,4,East
+January,Paper,Office Supplies,120,30,East
+February,Laptop,Electronics,1500,7,North
+February,Smartphone,Electronics,900,12,North
+February,Headphones,Accessories,200,20,North
+February,Office Chair,Furniture,500,4,South
+February,Desk,Furniture,700,3,South
+February,Printer,Office Equipment,380,5,East
+February,Paper,Office Supplies,140,35,East
+March,Laptop,Electronics,1300,6,North
+March,Smartphone,Electronics,850,11,North
+March,Headphones,Accessories,180,18,North
+March,Office Chair,Furniture,480,4,South
+March,Desk,Furniture,680,3,South
+March,Printer,Office Equipment,370,5,East
+March,Paper,Office Supplies,130,33,East
+April,Laptop,Electronics,1400,7,North
+April,Smartphone,Electronics,950,13,North
+April,Headphones,Accessories,220,22,North
+April,Office Chair,Furniture,520,5,South
+April,Desk,Furniture,720,3,South
+April,Printer,Office Equipment,400,6,East
+April,Paper,Office Supplies,150,38,East
+May,Laptop,Electronics,1350,6,North
+May,Smartphone,Electronics,880,12,North
+May,Headphones,Accessories,190,19,North
+May,Office Chair,Furniture,490,4,South
+May,Desk,Furniture,690,3,South
+May,Printer,Office Equipment,390,5,East
+May,Paper,Office Supplies,145,36,East
+June,Laptop,Electronics,1450,7,West
+June,Smartphone,Electronics,970,14,West
+June,Headphones,Accessories,230,23,West
+June,Office Chair,Furniture,530,5,West
+June,Desk,Furniture,730,3,West
+June,Printer,Office Equipment,410,6,West
+June,Paper,Office Supplies,155,39,West
+July,Laptop,Electronics,1550,8,West
+July,Smartphone,Electronics,1050,15,West
+July,Headphones,Accessories,250,25,West
+July,Office Chair,Furniture,550,6,West
+July,Desk,Furniture,750,4,West
+July,Printer,Office Equipment,430,7,West
+July,Paper,Office Supplies,165,42,West
+August,Laptop,Electronics,1600,8,North
+August,Smartphone,Electronics,1100,16,North
+August,Headphones,Accessories,270,27,North
+August,Office Chair,Furniture,570,6,South
+August,Desk,Furniture,770,4,South
+August,Printer,Office Equipment,450,7,East
+August,Paper,Office Supplies,175,44,East
+September,Laptop,Electronics,1500,7,North
+September,Smartphone,Electronics,1000,15,North
+September,Headphones,Accessories,240,24,North
+September,Office Chair,Furniture,540,5,South
+September,Desk,Furniture,740,3,South
+September,Printer,Office Equipment,420,6,East
+September,Paper,Office Supplies,160,40,East
+October,Laptop,Electronics,1650,8,North
+October,Smartphone,Electronics,1150,17,North
+October,Headphones,Accessories,280,28,North
+October,Office Chair,Furniture,580,6,South
+October,Desk,Furniture,780,4,South
+October,Printer,Office Equipment,460,7,East
+October,Paper,Office Supplies,180,45,East
+November,Laptop,Electronics,1800,9,West
+November,Smartphone,Electronics,1300,19,West
+November,Headphones,Accessories,320,32,West
+November,Office Chair,Furniture,620,7,West
+November,Desk,Furniture,820,5,West
+November,Printer,Office Equipment,500,8,West
+November,Paper,Office Supplies,200,50,West
+December,Laptop,Electronics,2000,10,West
+December,Smartphone,Electronics,1500,20,West
+December,Headphones,Accessories,350,35,West
+December,Office Chair,Furniture,650,7,West
+December,Desk,Furniture,850,5,West
+December,Printer,Office Equipment,530,9,West
+December,Paper,Office Supplies,220,55,West

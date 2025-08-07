@@ -1,0 +1,61 @@
+# Python
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+*.pyc
+*.pdb
+
+# Virtualenv
+venv/
+env/
+ENV/
+.venv/
+
+# Flask/Misc
+instance/
+*.db
+*.sqlite3
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+.DS_Store
+
+# VS Code settings
+.vscode/
+
+# Node.js (frontend)
+frontend/node_modules/
+frontend/.parcel-cache/
+frontend/.turbo/
+frontend/dist/
+frontend/.next/
+frontend/.eslintcache
+
+# NPM logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Build output (frontend)
+frontend/build/
+frontend/dist/
+
+# IDEs and editors
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# OS files
+Thumbs.db
+Desktop.ini
